@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database (Render ephemeral storage)
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db

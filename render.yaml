@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: valo-bot
+    plan: free # Can be changed to 'starter' for more power
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false # Set your token in the Render Dashboard -> Environment Variables
+      - key: PYTHON_VERSION
+        value: 3.11.0
