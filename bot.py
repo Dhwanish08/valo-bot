@@ -8,6 +8,10 @@ import asyncio
 import os
 from flask import Flask
 from threading import Thread
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 # ==========================================
 # DATABASE SETUP
